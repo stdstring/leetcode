@@ -1794,6 +1794,7 @@ add_subdirectory(Algorithms/Tasks.3501.4000/3548.EqualSumGridPartition2 bin/3548
 add_subdirectory(Algorithms/Tasks.3501.4000/3550.SmallestIndexEqualDigitSum bin/3550.SmallestIndexEqualDigitSum)
 add_subdirectory(Algorithms/Tasks.3501.4000/3551.MinSwapsToSortByDigitSum bin/3551.MinSwapsToSortByDigitSum)
 add_subdirectory(Algorithms/Tasks.3501.4000/3558.NumberWaysAssignEdgeWeights1 bin/3558.NumberWaysAssignEdgeWeights1)
+add_subdirectory(Algorithms/Tasks.3501.4000/3561.ResultingStringAfterAdjRemovals bin/3561.ResultingStringAfterAdjRemovals)
 add_subdirectory(Algorithms/Tasks.3501.4000/3567.MinAbsoluteDiffSlidingSubmatrix bin/3567.MinAbsoluteDiffSlidingSubmatrix)
 add_subdirectory(Algorithms/Tasks.3501.4000/3568.MinMoves2CleanClassroom bin/3568.MinMoves2CleanClassroom)
 add_subdirectory(Algorithms/Tasks.3501.4000/3583.CountSpecialTriplets bin/3583.CountSpecialTriplets)
