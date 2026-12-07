@@ -1241,6 +1241,7 @@ My solutions for tasks from [LeetCode](https://leetcode.com/problemset/all/):
 * [2079. Watering Plants](https://leetcode.com/problems/watering-plants/description/)
 * [2080. Range Frequency Queries](https://leetcode.com/problems/range-frequency-queries/description/)
 * [2081. Sum of k-Mirror Numbers](https://leetcode.com/problems/sum-of-k-mirror-numbers/description/)
+* [2086. Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/)
 * [2087. Minimum Cost Homecoming of a Robot in a Grid](https://leetcode.com/problems/minimum-cost-homecoming-of-a-robot-in-a-grid/description/)
 * [2089. Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/description/)
 * [2090. K Radius Subarray Averages](https://leetcode.com/problems/k-radius-subarray-averages/description/)
