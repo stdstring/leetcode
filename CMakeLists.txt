@@ -1849,3 +1849,4 @@ add_subdirectory(Algorithms/Tasks.3501.4000/3904.SmallestStableIndex2 bin/3904.S
 add_subdirectory(Algorithms/Tasks.3501.4000/3934.SmallestUniqueSubarray bin/3934.SmallestUniqueSubarray)
 add_subdirectory(Algorithms/Tasks.3501.4000/3942.MinOperationsToSortPermutation bin/3942.MinOperationsToSortPermutation)
 add_subdirectory(Algorithms/Tasks.3501.4000/3963.CreateGridWithExactlyOnePath bin/3963.CreateGridWithExactlyOnePath)
+add_subdirectory(Algorithms/Tasks.3501.4000/3983.SubseqAfterOneReplacement bin/3983.SubseqAfterOneReplacement)

@@ -1838,3 +1838,4 @@ My solutions for tasks from [LeetCode](https://leetcode.com/problemset/all/):
 * [3934. Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/description/)
 * [3942. Minimum Operations to Sort a Permutation](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/description/)
 * [3963. Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path/description/)
+* [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/description/)
