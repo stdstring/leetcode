@@ -1141,6 +1141,7 @@ My solutions for tasks from [LeetCode](https://leetcode.com/problemset/all/):
 * [1834. Single-Threaded CPU](https://leetcode.com/problems/single-threaded-cpu/description/)
 * [1838. Frequency of the Most Frequent Element](https://leetcode.com/problems/frequency-of-the-most-frequent-element/description/)
 * [1839. Longest Substring Of All Vowels in Order](https://leetcode.com/problems/longest-substring-of-all-vowels-in-order/description/)
+* [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/description/)
 * [1845. Seat Reservation Manager](https://leetcode.com/problems/seat-reservation-manager/description/)
 * [1846. Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/description/)
 * [1848. Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element/description/)
