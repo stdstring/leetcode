@@ -1838,6 +1838,7 @@ add_subdirectory(Algorithms/Tasks.3501.4000/3761.MinAbsDistanceBetweenMirrorPair
 add_subdirectory(Algorithms/Tasks.3501.4000/3783.MirrorDistanceOfInteger bin/3783.MirrorDistanceOfInteger)
 add_subdirectory(Algorithms/Tasks.3501.4000/3789.MinCostToAcquireRequiredItems bin/3789.MinCostToAcquireRequiredItems)
 add_subdirectory(Algorithms/Tasks.3501.4000/3838.WeightedWordMapping bin/3838.WeightedWordMapping)
+add_subdirectory(Algorithms/Tasks.3501.4000/3842.ToggleLightBulbs bin/3842.ToggleLightBulbs)
 add_subdirectory(Algorithms/Tasks.3501.4000/3863.MinOperationsToSortString bin/3863.MinOperationsToSortString)
 add_subdirectory(Algorithms/Tasks.3501.4000/3867.SumGCDFormedPairs bin/3867.SumGCDFormedPairs)
 add_subdirectory(Algorithms/Tasks.3501.4000/3870.CountCommasInRange1 bin/3870.CountCommasInRange1)
