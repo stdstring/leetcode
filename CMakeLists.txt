@@ -1847,6 +1847,7 @@ add_subdirectory(Algorithms/Tasks.3501.4000/3875.ConstructUniformParityArray1 bi
 add_subdirectory(Algorithms/Tasks.3501.4000/3876.ConstructUniformParityArray2 bin/3876.ConstructUniformParityArray2)
 add_subdirectory(Algorithms/Tasks.3501.4000/3882.MinXORPathInGrid bin/3882.MinXORPathInGrid)
 add_subdirectory(Algorithms/Tasks.3501.4000/3884.FirstMatchingCharFromBothEnds bin/3884.FirstMatchingCharFromBothEnds)
+add_subdirectory(Algorithms/Tasks.3501.4000/3894.TrafficSignalColor bin/3894.TrafficSignalColor)
 add_subdirectory(Algorithms/Tasks.3501.4000/3903.SmallestStableIndex1 bin/3903.SmallestStableIndex1)
 add_subdirectory(Algorithms/Tasks.3501.4000/3904.SmallestStableIndex2 bin/3904.SmallestStableIndex2)
 add_subdirectory(Algorithms/Tasks.3501.4000/3934.SmallestUniqueSubarray bin/3934.SmallestUniqueSubarray)
